@@ -1,1 +1,0 @@
-# Japan-Warehouse-Robotics-Market
